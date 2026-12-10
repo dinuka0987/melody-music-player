@@ -1,0 +1,8 @@
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowSplashScreenBackground">#202B36</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_melody</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#202B36</item>
+    </style>
+</resources>

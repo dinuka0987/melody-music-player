@@ -1,0 +1,2 @@
+<!-- audio_service resolves media control icons by name at runtime. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@drawable/*" />
